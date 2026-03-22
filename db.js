@@ -1,9 +1,13 @@
 // step-1 import mongoose
 const mongoose = require("mongoose");
+// import dotenv file and config
+require("dotenv").config();
 
 // step-1 Define the MongoDB connection URL
-const mongoURL = "mongodb://localhost:27017/hotels"
-
+// local MongoDB URL
+// const mongoURL = process.env.MONGODB_URL_LOCAL;
+// Online MongoDB URL
+const mongoURL = process.env.MONGODB_URL;
 // step-2 Setup MongoDB connection
 mongoose.connect(mongoURL, {
     useNewUrlParser: true,
